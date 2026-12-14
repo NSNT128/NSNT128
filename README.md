@@ -5,7 +5,7 @@ I enjoy programming close to the hardware and building things for the web.
 
 ## Projects
 
-**Pong in C on RISC-V** (IS1500, with a partner)
+**[Pong in C on RISC-V](https://github.com/NSNT128/PongGame)** (IS1500, with a partner)
 A two player game running on a DTEK-V board, drawing straight into VGA memory,
 with menu, scoring and physical controllers over GPIO.
 

@@ -21,7 +21,11 @@ abstract classes and exception handling.
 School project in plain HTML, CSS and JavaScript with a shopping cart saved
 in the browser.
 
+**[2D farming game](https://github.com/NSNT128/2d-farming-game)**
+Early Unity prototype in C# from upper secondary school, with character
+animations and a selectable hotbar.
+
 ## Skills
-C, Assembly, Java, Python, TypeScript, JavaScript, SQL, HTML, CSS, React, Supabase, Git, Linux
+C, C#, Assembly, Java, Python, TypeScript, JavaScript, SQL, HTML, CSS, React, Supabase, Unity, Git, Linux
 
 Based in Stockholm. Looking for a summer 2027 position.

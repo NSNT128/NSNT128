@@ -13,6 +13,10 @@ with menu, scoring and physical controllers over GPIO.
 Training log built with React, TypeScript and Supabase, with per-user data
 isolation enforced by Postgres row-level security.
 
+**[Bank system](https://github.com/NSNT128/bank-system)**
+Console banking app in Java from upper secondary school, using inheritance,
+abstract classes and exception handling.
+
 ## Skills
 C, Assembly, Java, Python, TypeScript, JavaScript, SQL, HTML, CSS, React, Supabase, Git, Linux
 

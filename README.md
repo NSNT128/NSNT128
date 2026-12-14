@@ -17,6 +17,10 @@ isolation enforced by Postgres row-level security.
 Console banking app in Java from upper secondary school, using inheritance,
 abstract classes and exception handling.
 
+**[Gym webshop](https://github.com/NSNT128/gym-webshop)** ([live demo](https://nsnt128.github.io/gym-webshop/))
+School project in plain HTML, CSS and JavaScript with a shopping cart saved
+in the browser.
+
 ## Skills
 C, Assembly, Java, Python, TypeScript, JavaScript, SQL, HTML, CSS, React, Supabase, Git, Linux
 

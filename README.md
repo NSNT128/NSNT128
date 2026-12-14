@@ -14,6 +14,6 @@ Training log built with React, TypeScript and Supabase, with per-user data
 isolation enforced by Postgres row-level security.
 
 ## Skills
-Python, HTML, CSS, Assembly, TypeScript, JavaScript, Java, SQL, React, Supabase, Git, Linux
+C, Assembly, Java, Python, TypeScript, JavaScript, SQL, HTML, CSS, React, Supabase, Git, Linux
 
 Based in Stockholm. Looking for a summer 2027 position.

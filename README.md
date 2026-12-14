@@ -1,7 +1,7 @@
 # Hi, I'm Noah
 
 Second year engineering student at KTH Royal Institute of Technology, computer science track.
-I like working at both ends of the stack, from hardware registers to web apps.
+I enjoy programming close to the hardware and building things for the web.
 
 ## Projects
 
@@ -10,8 +10,8 @@ A two player game running on a DTEK-V board, drawing straight into VGA memory,
 with menu, scoring and physical controllers over GPIO.
 
 **[Family Fitness](https://github.com/NSNT128/family-fitness)**
-Training log built with React, TypeScript and Supabase, with per-user data
-isolation enforced by Postgres row-level security.
+A training app for my family, built with AI assistance. It logs sets, tracks
+personal records and shows progress charts.
 
 **[Bank system](https://github.com/NSNT128/bank-system)**
 Console banking app in Java from upper secondary school, using inheritance,
@@ -26,6 +26,6 @@ Early Unity prototype in C# from upper secondary school, with character
 animations and a selectable hotbar.
 
 ## Skills
-C, C#, Assembly, Java, Python, TypeScript, JavaScript, SQL, HTML, CSS, React, Supabase, Unity, Git, Linux
+C, Java, Python, HTML, CSS, JavaScript, C#, Unity, Assembly, Git
 
 Based in Stockholm. Looking for a summer 2027 position.
